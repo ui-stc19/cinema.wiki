@@ -1,3 +1,3 @@
 Welcome to the cinema wiki!
-Update
+Update2
 <!-- DOCTYPE:tutorial SKU:test_sku -->

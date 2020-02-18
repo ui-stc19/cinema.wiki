@@ -1,2 +1,2 @@
 Title test
-doctype:projects sku:test_sku-5
+doctype:projects sku:test_sku-1

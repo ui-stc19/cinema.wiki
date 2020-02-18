@@ -1,3 +1,3 @@
 Title test
 
-doctype:projects sku:test_sku-3
+doctype:projects sku:test_sku-1

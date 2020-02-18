@@ -1,4 +1,4 @@
 Title test
-doctype:tutorial sku:test_sku-2
+doctype:tutorial sku:test_sku-4
 
-doctype:project sku:test_sku-1
+doctype:project sku:test_sku-5
